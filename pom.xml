@@ -61,12 +61,14 @@
 <!--  Artifactory deployment (UNCHANGED)  -->
 <distributionManagement>
 <repository>
-<id>libs-release-local</id>
-<url>http://35.154.166.72:8081/artifactory/libs-release-local</url>
+<id>central</id>
+<name>ip-172-31-0-212-releases</name>
+<url>http://3.236.75.75:8081/artifactory/library-release-local</url>
 </repository>
 <snapshotRepository>
-<id>libs-snapshot-local</id>
-<url>http://35.154.166.72:8081/artifactory/libs-snapshot-local</url>
+<id>snapshots</id>
+<name>ip-172-31-0-212-snapshots</name>
+<url>http://3.236.75.75:8081/artifactory/library-snapshot-local</url>
 </snapshotRepository>
 </distributionManagement>
 </project>
